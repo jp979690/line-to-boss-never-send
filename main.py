@@ -2,6 +2,7 @@
 
 At most 200 characters, naming the exact moment: the renamed file,
 the all-hands credit grab, and the Friday-evening fix request.
+Revised after a first run so the refusal lands as the last word.
 """
 
 import os
